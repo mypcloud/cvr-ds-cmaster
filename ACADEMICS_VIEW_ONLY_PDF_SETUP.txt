@@ -1,0 +1,27 @@
+CSE (DATA SCIENCE) ACADEMICS - VIEW-ONLY PDF PAGES
+
+Pages:
+- /academics/calendar
+- /academics/syllabus
+- /academics/timetables
+
+The header Academics menu and footer Academics section link to all three pages.
+
+All three pages use the Academic Calendar year-card interaction pattern. PDFs are shown in an embedded viewer. No separate Download buttons or download links are provided. The PDF viewer toolbar is hidden in supported browser PDF viewers using #toolbar=0.
+
+SYLLABUS PDFs INCLUDED
+public/pdfs/syllabus/CSE-DS-I-Year-R22-I-Semester.pdf
+public/pdfs/syllabus/CSE-DS-II-Year-R18.pdf
+public/pdfs/syllabus/CSE-DS-II-Year-R22-2023-24.pdf
+public/pdfs/syllabus/CSE-DS-II-Year-R25-2026-27.pdf
+public/pdfs/syllabus/CSE-DS-III-IV-Year-R18.pdf
+public/pdfs/syllabus/CSE-DS-III-IV-Year-R22.pdf
+
+Edit syllabus year/regulation labels and PDF paths in:
+src/data/academicDocuments.js
+
+TIMETABLES
+No timetable PDF was included in the uploaded files. The four year cards are created, and each displays an upload-pending message in its viewer. When official timetable PDFs are received, add them under public/pdfs/timetables/ and configure timetableByYear in src/data/academicDocuments.js.
+
+BRANCH FILTER
+Only uploaded files explicitly identified as CSE (Data Science) or a combined CSE syllabus explicitly listing Data Science were included. Files for the separate AI&DS programme were not added to this CSE (Data Science) website.
